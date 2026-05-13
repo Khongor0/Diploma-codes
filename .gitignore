@@ -1,0 +1,16 @@
+# Large output and dataset files
+outputs/
+*.csv
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.venv/
+.env
+
+# Editor
+.vscode/
