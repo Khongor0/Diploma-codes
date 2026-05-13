@@ -66,19 +66,6 @@ label
 Name: count, dtype: int64
 
 ====================================
-Insider Score Summary
-====================================
-count    693100.000000
-mean          0.059923
-std           0.097193
-min           0.000000
-25%           0.000000
-50%           0.002308
-75%           0.098602
-max           0.902269
-Name: insider_score, dtype: float64
-
-====================================
 Saved Files
 ====================================
 All comparison        : /home/khongor/dataset/r4.2/rf1/outputs/r5.2_prediction_vs_answer.csv
