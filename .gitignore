@@ -1,8 +1,14 @@
-# Large output and dataset files
-outputs/
+# Outputs доторх бүх файлыг ignore хийнэ
+outputs/*
+
+# Гэхдээ txt тайлангуудыг Git-д оруулна
+!outputs/*.txt
+
+# Том dataset/model файлуудыг оруулахгүй
 *.csv
 *.pkl
-
+__pycache__/
+*.pyc
 # Python cache
 __pycache__/
 *.pyc

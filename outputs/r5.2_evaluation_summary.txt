@@ -1,0 +1,88 @@
+====================================
+External Evaluation Summary
+====================================
+
+Model trained on : CERT r4.2
+Tested on        : CERT r5.2
+Threshold        : 0.4
+
+====================================
+Prediction vs Answer Count
+====================================
+compare_result
+TN_zuv_normal            690821
+FP_buruu_sereglel          1311
+TP_zuv_olson_haldlaga       764
+FN_aldsan_haldlaga          204
+Name: count, dtype: int64
+
+====================================
+Confusion Matrix
+====================================
+[[690821   1311]
+ [   204    764]]
+
+[[TN FP]
+ [FN TP]]
+
+TN буюу зөв normal           : 690821
+FP буюу буруу сэрэмжлүүлэг  : 1311
+FN буюу алдсан халдлага     : 204
+TP буюу зөв олсон халдлага  : 764
+
+====================================
+Classification Report
+====================================
+              precision    recall  f1-score   support
+
+           0     0.9997    0.9981    0.9989    692132
+           1     0.3682    0.7893    0.5021       968
+
+    accuracy                         0.9978    693100
+   macro avg     0.6839    0.8937    0.7505    693100
+weighted avg     0.9988    0.9978    0.9982    693100
+
+
+====================================
+AUC Scores
+====================================
+ROC-AUC : 0.9782009997507759
+PR-AUC  : 0.745741737497188
+
+====================================
+Prediction Label Count
+====================================
+predicted_label
+0    691025
+1      2075
+Name: count, dtype: int64
+
+====================================
+True Label Count
+====================================
+label
+0    692132
+1       968
+Name: count, dtype: int64
+
+====================================
+Insider Score Summary
+====================================
+count    693100.000000
+mean          0.059923
+std           0.097193
+min           0.000000
+25%           0.000000
+50%           0.002308
+75%           0.098602
+max           0.902269
+Name: insider_score, dtype: float64
+
+====================================
+Saved Files
+====================================
+All comparison        : /home/khongor/dataset/r4.2/rf1/outputs/r5.2_prediction_vs_answer.csv
+Detected insiders     : /home/khongor/dataset/r4.2/rf1/outputs/r5.2_detected_insiders.csv
+True positives        : /home/khongor/dataset/r4.2/rf1/outputs/r5.2_true_positive_insiders.csv
+Missed insiders       : /home/khongor/dataset/r4.2/rf1/outputs/r5.2_missed_insiders.csv
+False alarms          : /home/khongor/dataset/r4.2/rf1/outputs/r5.2_false_alarms.csv

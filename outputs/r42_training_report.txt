@@ -1,0 +1,114 @@
+CERT r4.2 Random Forest training with 19 selected features
+======================================================================
+
+Answer event user-days: 986
+Feature count: 86
+
+Selected features:
+- logon_count
+- after_hours_ratio
+- weekend_logon_ratio
+- file_access
+- archive_file_ratio
+- doc_file_ratio
+- file_write_ratio
+- email_count
+- external_email_ratio
+- avg_email_recipients
+- after_hours_email_ratio
+- unique_external_domains
+- web_activity
+- unique_domain_count
+- cloud_storage_ratio
+- job_search_ratio
+- device_usage
+- device_connect_ratio
+- unique_device_count
+- after_hours_file_access
+- after_hours_email_count
+- device_file_interaction
+- device_write_interaction
+- external_email_file_interaction
+- external_domain_email_interaction
+- cloud_file_interaction
+- job_search_email_interaction
+- suspicious_web_ratio
+- risk_combo_score
+- logon_count_user_zscore
+- after_hours_ratio_user_zscore
+- weekend_logon_ratio_user_zscore
+- file_access_user_zscore
+- archive_file_ratio_user_zscore
+- doc_file_ratio_user_zscore
+- file_write_ratio_user_zscore
+- email_count_user_zscore
+- external_email_ratio_user_zscore
+- avg_email_recipients_user_zscore
+- after_hours_email_ratio_user_zscore
+- unique_external_domains_user_zscore
+- web_activity_user_zscore
+- unique_domain_count_user_zscore
+- cloud_storage_ratio_user_zscore
+- job_search_ratio_user_zscore
+- device_usage_user_zscore
+- device_connect_ratio_user_zscore
+- unique_device_count_user_zscore
+- logon_count_rolling_mean_30
+- logon_count_rolling_zscore_30
+- after_hours_ratio_rolling_mean_30
+- after_hours_ratio_rolling_zscore_30
+- weekend_logon_ratio_rolling_mean_30
+- weekend_logon_ratio_rolling_zscore_30
+- file_access_rolling_mean_30
+- file_access_rolling_zscore_30
+- archive_file_ratio_rolling_mean_30
+- archive_file_ratio_rolling_zscore_30
+- doc_file_ratio_rolling_mean_30
+- doc_file_ratio_rolling_zscore_30
+- file_write_ratio_rolling_mean_30
+- file_write_ratio_rolling_zscore_30
+- email_count_rolling_mean_30
+- email_count_rolling_zscore_30
+- external_email_ratio_rolling_mean_30
+- external_email_ratio_rolling_zscore_30
+- avg_email_recipients_rolling_mean_30
+- avg_email_recipients_rolling_zscore_30
+- after_hours_email_ratio_rolling_mean_30
+- after_hours_email_ratio_rolling_zscore_30
+- unique_external_domains_rolling_mean_30
+- unique_external_domains_rolling_zscore_30
+- web_activity_rolling_mean_30
+- web_activity_rolling_zscore_30
+- unique_domain_count_rolling_mean_30
+- unique_domain_count_rolling_zscore_30
+- cloud_storage_ratio_rolling_mean_30
+- cloud_storage_ratio_rolling_zscore_30
+- job_search_ratio_rolling_mean_30
+- job_search_ratio_rolling_zscore_30
+- device_usage_rolling_mean_30
+- device_usage_rolling_zscore_30
+- device_connect_ratio_rolling_mean_30
+- device_connect_ratio_rolling_zscore_30
+- unique_device_count_rolling_mean_30
+- unique_device_count_rolling_zscore_30
+
+Threshold: 0.34780176179661515
+Validation ROC-AUC: 0.9999872848512769
+Validation PR-AUC : 0.9973937909214774
+Test ROC-AUC: 1.0
+Test PR-AUC : 0.9999999999999999
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9999    1.0000     44533
+           1     0.9516    1.0000    0.9752        59
+
+    accuracy                         0.9999     44592
+   macro avg     0.9758    1.0000    0.9876     44592
+weighted avg     0.9999    0.9999    0.9999     44592
+
+
+Confusion Matrix:
+[[44530     3]
+ [    0    59]]
