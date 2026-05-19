@@ -94,7 +94,7 @@ def train_rf(X_train, y_train):
     """
 
     model = RandomForestClassifier(
-        n_estimators=400,
+        n_estimators=300,
         max_depth=None,
         min_samples_split=10,
         min_samples_leaf=5,
