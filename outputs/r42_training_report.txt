@@ -92,23 +92,23 @@ Selected features:
 - unique_device_count_rolling_mean_30
 - unique_device_count_rolling_zscore_30
 
-Threshold: 0.34780176179661515
-Validation ROC-AUC: 0.9999872848512769
-Validation PR-AUC : 0.9973937909214774
+Threshold: 0.3863446208428535
+Validation ROC-AUC: 0.9999871797674031
+Validation PR-AUC : 0.9974162276416215
 Test ROC-AUC: 1.0
-Test PR-AUC : 0.9999999999999999
+Test PR-AUC : 0.9999999999999998
 
 Classification Report:
               precision    recall  f1-score   support
 
-           0     1.0000    0.9999    1.0000     44533
-           1     0.9516    1.0000    0.9752        59
+           0     1.0000    1.0000    1.0000     44533
+           1     1.0000    1.0000    1.0000        59
 
-    accuracy                         0.9999     44592
-   macro avg     0.9758    1.0000    0.9876     44592
-weighted avg     0.9999    0.9999    0.9999     44592
+    accuracy                         1.0000     44592
+   macro avg     1.0000    1.0000    1.0000     44592
+weighted avg     1.0000    1.0000    1.0000     44592
 
 
 Confusion Matrix:
-[[44530     3]
+[[44533     0]
  [    0    59]]
